@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="/static/paymentPage.css">
+</head>
+<body>
+    <div id="container">
+        <form id="checkoutForm">
+            <div id="formTitleContainer"><h2>Checkout</h2></div>
+            <p>Your order total: <strong id="checkoutTotal">0 AFN</strong></p>
+            <input type="text" id="firstName" placeholder="First name" required>
+            <input type="text" id="lastName" placeholder="Last name" required>
+            <input type="tel" id="phone" placeholder="Phone number" required>
+            <textarea id="address" placeholder="Delivery address" required rows="3"></textarea>
+            <p class="notice">Training project: no real card details or online payment are collected. The order will be saved in the Django database as pending.</p>
+            <div id="buttons">
+                <input type="submit" id="submiButton" value="Place order">
+                <button id="mainPageButton" type="button">Main Page</button>
+            </div>
+            <p id="checkoutMessage" role="status"></p>
+        </form>
+    </div>
+    <script src="/static/paymentPage.js"></script>
+</body>
+</html>

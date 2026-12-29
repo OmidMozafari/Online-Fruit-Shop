@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Online Fruit Shop</h1>
+        <span id="userIcon" title="Admin login">👤</span>
+
+        <form action="#" id="adminSmallPage">
+            <h2>Admin section</h2>
+            <input type="text" id="adminUsername" placeholder="Admin username" autocomplete="username" required>
+            <small id="adminUsernameError">Invalid username</small>
+            <input type="password" id="adminPassword" placeholder="Password" autocomplete="current-password" required>
+            <small id="adminPasswordError">Invalid password</small>
+            <input type="submit" id="adminSmallPageSubmitButton" value="Login">
+        </form>
+
+        <div id="ProductsContainer">
+            <div id="products">
+                <h2>Products</h2>
+                <h6>Note: All the prices are based on one kilogram</h6>
+                <p id="loadingProducts">Loading products...</p>
+                <ul id="productList"></ul>
+            </div>
+            <div id="purchasing">
+                <label for="productName">Product Name</label>
+                <input type="text" id="productName" list="availableProducts" placeholder="e.g. Apple">
+                <datalist id="availableProducts"></datalist>
+                <small id="productNameError">Wrong Entry! Kindly select fruits from the list</small>
+
+                <label for="productQuantity">Quantity (kg)</label>
+                <input type="number" id="productQuantity" min="1" step="1">
+                <small id="invalidNumberError">Please enter a value more than 0</small>
+
+                <button id="addToCart" type="button">Add To cart</button>
+                <button id="stopPurchasing" type="button">Show the cart</button>
+                <small id="stopPurchasingError">Kindly, add something to the cart first then click this button</small>
+
+                <p id="message"></p>
+                <h3>Current Total: <span id="total">0</span> AFN</h3>
+                <ul id="purchaseList"></ul>
+            </div>
+        </div>
+    </div>
+    <div class="result">
+        <div id="finalCartTitels">
+            <h2 id="finalTitle">Final Cart</h2>
+            <div id="finalTotalTitleValueContainer">
+                <h2 id="FinalTotalTitle">Final Price: </h2>
+                <span id="FinalTotalValue">0 AFN</span>
+            </div>
+        </div>
+        <ul id="finalList"></ul>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

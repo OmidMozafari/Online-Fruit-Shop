@@ -1,0 +1,147 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+     background-color: #f9fafb
+}
+#container{
+    width: 400px;
+    margin: 50px auto;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 20px;
+
+}
+#formTitleContainer{
+    font-size: 22px;
+    text-transform: capitalize;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+}
+form input{
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+}
+#paymentImagesContainer{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+
+}
+
+.paymentImages{
+    width: 40px;
+}
+
+
+/* submit button style */
+#buttons{
+    display: flex;
+    flex-direction: column;
+}
+#submiButton{
+    margin-top: 10px;
+    padding:8px;
+    border-radius:5px;
+    border:1px solid #ccc;
+    margin-bottom:5px;
+    background-color: rgb(10, 10, 202);
+    color: white;
+}
+#submiButton:hover{
+    cursor: pointer;
+    background-color: rgb(2, 2, 105);
+}
+#mainPageButton{
+    padding:8px;
+    border-radius:5px;
+    border:1px solid #ccc;
+    margin-bottom:5px;
+    background-color: rgb(10, 10, 202);
+    color: white;
+}
+#mainPageButton:hover{
+    cursor: pointer;
+    background-color: rgb(2, 2, 105);
+}
+
+/* responsive section */
+
+@media (min-width:480px){
+    #container{
+        width:420px;
+        margin:60px auto;
+}
+}
+
+@media (min-width:768px){
+    #container{ 
+        width:500px;
+        margin:80px auto;
+}
+#paymentImagesContainer{
+    width:70%;
+}
+.paymentImages{
+    width:45px;
+}
+}
+
+@media (min-width:1024px){
+    #container{
+        width:600px;
+        margin:100px auto;
+    }
+#paymentImagesContainer{
+    width:60%;
+}
+.paymentImages{
+    width:50px;
+}
+}
+
+@media (min-width:1440px){
+    #container{
+        width:700px;
+        margin:120px auto;
+}
+#paymentImagesContainer{
+    width:55%;
+}
+.paymentImages{
+    width:55px;
+}
+}
+
+@media (min-width:1920px){
+    #container{
+        width:800px;
+        margin:140px auto;
+}
+#paymentImagesContainer{
+    width:50%;
+}
+.paymentImages{
+    width:60px;
+}
+}
+
+
+form textarea { border:2px solid #f0f0f0; border-radius:4px; display:block; width:100%; padding:10px; font:14px Arial; resize:vertical; }
+.notice { font-size:12px; line-height:1.5; color:#555; }
+#checkoutMessage { font-size:14px; line-height:1.5; overflow-wrap:anywhere; }
+#submiButton:disabled { opacity:.6; cursor:wait; }
